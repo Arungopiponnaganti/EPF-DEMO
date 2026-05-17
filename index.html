@@ -67,7 +67,7 @@
 
     .progress span {
       display: block;
-      width: 8.33%;
+      width: 9.09%;
       height: 100%;
       background: linear-gradient(90deg, var(--teal), var(--clay), var(--mustard));
       transition: width 180ms ease;
@@ -250,6 +250,221 @@
       stroke-linecap: round;
       stroke-linejoin: round;
       flex: 0 0 auto;
+    }
+
+    .cover-layout {
+      display: block;
+    }
+
+    .cover-main {
+      min-width: 0;
+      max-width: 940px;
+    }
+
+    .cover-main h1 {
+      max-width: 930px;
+      font-size: clamp(3rem, 5.25vw, 5.15rem);
+    }
+
+    .cover-contact {
+      display: grid;
+      grid-template-columns: minmax(210px, 0.34fr) minmax(0, 1fr);
+      gap: clamp(20px, 3.4vw, 38px);
+      align-items: center;
+      max-width: 1200px;
+      margin-top: clamp(34px, 4.4vw, 50px);
+      padding: clamp(18px, 2.1vw, 24px) clamp(20px, 2.8vw, 30px);
+      border: 1px solid rgba(29, 37, 34, 0.16);
+      border-left: 5px solid var(--teal);
+      background: rgba(251, 248, 241, 0.86);
+      box-shadow: 0 18px 52px rgba(29, 37, 34, 0.09);
+    }
+
+    .cover-contact h3 {
+      margin-bottom: 6px;
+      font-family: var(--sans);
+      font-size: clamp(1.28rem, 1.8vw, 1.75rem);
+      font-weight: 850;
+      line-height: 1.08;
+    }
+
+    .presenter-stack {
+      min-width: 0;
+      padding-right: clamp(16px, 2.3vw, 28px);
+      border-right: 1px solid var(--line);
+    }
+
+    .cover-contact .intro-company {
+      max-width: 260px;
+      margin-bottom: 0;
+      color: #38423d;
+      font-size: clamp(0.92rem, 1.06vw, 1.02rem);
+      font-weight: 800;
+      line-height: 1.2;
+    }
+
+    .cover-contact .intro-label {
+      margin-bottom: 7px;
+      font-size: 0.66rem;
+    }
+
+    .cover-contact .contact-list {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: clamp(14px, 2vw, 24px);
+      margin-top: 0;
+      padding-top: 0;
+      border: 0;
+      background: transparent;
+    }
+
+    .cover-contact .contact-row {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 6px;
+      align-content: center;
+      min-height: auto;
+      padding: 0;
+      background: transparent;
+    }
+
+    .contact-list {
+      display: grid;
+      gap: 13px;
+      margin-top: 24px;
+      padding-top: 20px;
+      border-top: 1px solid var(--line);
+    }
+
+    .contact-row {
+      display: grid;
+      grid-template-columns: 52px minmax(0, 1fr);
+      gap: 24px;
+      align-items: baseline;
+    }
+
+    .contact-label {
+      color: var(--muted);
+      font-size: 0.68rem;
+      font-weight: 900;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    .contact-value {
+      color: var(--teal);
+      font-size: clamp(0.86rem, 0.92vw, 0.98rem);
+      font-weight: 800;
+      line-height: 1.25;
+      text-decoration: none;
+      overflow-wrap: anywhere;
+    }
+
+    .cover-contact .contact-value {
+      font-size: clamp(0.78rem, 0.88vw, 0.9rem);
+      white-space: nowrap;
+      overflow-wrap: normal;
+    }
+
+    #cover-slide::after {
+      color: rgba(15, 118, 110, 0.032);
+      font-size: clamp(3.8rem, 7.2vw, 6.8rem);
+      top: 52%;
+    }
+
+    .contact-value:hover {
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    .cover-layout .metric-rail {
+      grid-column: 1 / -1;
+      width: 100%;
+    }
+
+    .thank-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 0.9fr) minmax(320px, 0.62fr);
+      gap: clamp(30px, 6vw, 84px);
+      align-items: center;
+    }
+
+    .thank-title {
+      max-width: 780px;
+      font-size: clamp(4rem, 7.6vw, 7.4rem);
+      line-height: 1.08;
+    }
+
+    .thank-card {
+      padding: clamp(26px, 4vw, 42px);
+      border: 1px solid rgba(29, 37, 34, 0.14);
+      border-top: 5px solid var(--teal);
+      background: rgba(251, 248, 241, 0.82);
+      box-shadow: var(--shadow);
+    }
+
+    .thank-card .intro-link {
+      display: flex;
+    }
+
+    .intro-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(340px, 0.72fr);
+      gap: clamp(30px, 6vw, 84px);
+      align-items: center;
+    }
+
+    .intro-card {
+      padding: clamp(26px, 4vw, 42px);
+      border-top: 5px solid var(--clay);
+      background: rgba(251, 248, 241, 0.84);
+      box-shadow: var(--shadow);
+    }
+
+    .intro-label {
+      margin-bottom: 12px;
+      color: var(--muted);
+      font-size: 0.78rem;
+      font-weight: 900;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    .intro-card h3 {
+      margin-bottom: 14px;
+      font-family: var(--serif);
+      font-size: clamp(2.3rem, 4.3vw, 4.2rem);
+      font-weight: 500;
+      line-height: 1;
+    }
+
+    .intro-company {
+      display: block;
+      margin: 0 0 10px;
+      color: #f26b1e;
+      font-size: clamp(1.25rem, 2vw, 1.65rem);
+      line-height: 1.15;
+      margin-top: 10px;
+    }
+
+    .intro-link {
+      display: inline-flex;
+      align-items: center;
+      min-height: 36px;
+      color: var(--teal);
+      font-size: clamp(1rem, 1.35vw, 1.16rem);
+      font-weight: 800;
+      text-decoration: none;
+    }
+
+    .intro-link:hover {
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    .intro-rule {
+      height: 1px;
+      margin: clamp(22px, 3vw, 32px) 0;
+      background: var(--line);
     }
 
     .number {
@@ -1007,6 +1222,9 @@
     @media (max-width: 1020px) {
       .split,
       .split.wide-left,
+      .cover-layout,
+      .thank-layout,
+      .intro-layout,
       .problem-map,
       .dashboard-section,
       .mvp-grid,
@@ -1040,6 +1258,17 @@
       .dashboard-mock {
         width: 76%;
       }
+
+      .cover-contact {
+        grid-template-columns: 1fr;
+      }
+
+      .presenter-stack {
+        padding-right: 0;
+        padding-bottom: 18px;
+        border-right: 0;
+        border-bottom: 1px solid var(--line);
+      }
     }
 
     @media (max-width: 700px) {
@@ -1063,6 +1292,9 @@
       }
 
       .metric-rail,
+      .cover-layout,
+      .thank-layout,
+      .intro-layout,
       .module-grid,
       .understanding-board,
       .flow,
@@ -1119,6 +1351,19 @@
         white-space: normal;
       }
 
+      .cover-contact {
+        margin-top: 30px;
+        padding-top: 22px;
+      }
+
+      .cover-contact .contact-list {
+        grid-template-columns: 1fr;
+      }
+
+      .cover-contact .contact-value {
+        white-space: normal;
+      }
+
       .slide::after {
         top: auto;
         left: 18px;
@@ -1161,15 +1406,17 @@
 <body>
   <div class="progress" aria-hidden="true"><span id="progress-bar"></span></div>
   <nav class="deck-nav" aria-label="Slide navigation">
-    <a href="#slide-1" aria-label="Slide 1"></a>
-    <a href="#slide-2" aria-label="Slide 2"></a>
-    <a href="#slide-understanding" aria-label="Slide 3"></a>
-    <a href="#slide-3" aria-label="Slide 4"></a>
-    <a href="#slide-4" aria-label="Slide 5"></a>
-    <a href="#slide-5" aria-label="Slide 6"></a>
-    <a href="#slide-6" aria-label="Slide 7"></a>
-    <a href="#slide-7" aria-label="Slide 8"></a>
-    <a href="#slide-8" aria-label="Slide 9"></a>
+    <a href="#cover-slide" aria-label="Slide 1"></a>
+    <a href="#slide-1" aria-label="Slide 2"></a>
+    <a href="#slide-2" aria-label="Slide 3"></a>
+    <a href="#slide-understanding" aria-label="Slide 4"></a>
+    <a href="#slide-3" aria-label="Slide 5"></a>
+    <a href="#slide-4" aria-label="Slide 6"></a>
+    <a href="#slide-5" aria-label="Slide 7"></a>
+    <a href="#slide-6" aria-label="Slide 8"></a>
+    <a href="#slide-7" aria-label="Slide 9"></a>
+    <a href="#slide-8" aria-label="Slide 10"></a>
+    <a href="#thank-you" aria-label="Slide 11"></a>
   </nav>
 
   <button class="control prev" type="button" aria-label="Previous slide">
@@ -1180,25 +1427,67 @@
   </button>
 
   <main>
+    <section class="slide" id="cover-slide" data-title="Cover">
+      <div class="slide-inner cover-layout">
+        <div class="cover-main">
+          <p class="kicker">Understanding document</p>
+          <h1>ERP Software Understanding Document</h1>
+          <p class="lead">Prepared for the client discussion on a centralized work management and ERP-style operating platform for apparel supply chain management.</p>
+          <div class="meta-row">
+            <span class="pill">
+              <svg viewBox="0 0 24 24"><path d="M3 3v18h18"></path><path d="m7 15 4-4 4 4 5-7"></path></svg>
+              Business process understanding
+            </span>
+            <span class="pill">
+              <svg viewBox="0 0 24 24"><path d="M4 4h16v16H4z"></path><path d="M8 8h8"></path><path d="M8 12h8"></path><path d="M8 16h5"></path></svg>
+              System requirement overview
+            </span>
+          </div>
+        </div>
+        <aside class="cover-contact" aria-label="Presenter contact details">
+          <div class="presenter-stack">
+            <p class="intro-label">Prepared and presented by</p>
+            <h3>Ayaan</h3>
+            <strong class="intro-company">Mayura Software Solutions</strong>
+          </div>
+          <div class="contact-list">
+            <div class="contact-row">
+              <span class="contact-label">Phone</span>
+              <a class="contact-value" href="tel:+918019752192">+91 8019752192</a>
+            </div>
+            <div class="contact-row">
+              <span class="contact-label">Email</span>
+              <a class="contact-value" href="mailto:ayaan.candy@mayurasoft.com">ayaan.candy@mayurasoft.com</a>
+            </div>
+            <div class="contact-row">
+              <span class="contact-label">Website</span>
+              <a class="contact-value" href="https://www.mayurasoft.com" target="_blank" rel="noopener">www.mayurasoft.com</a>
+            </div>
+          </div>
+        </aside>
+      </div>
+      <span class="slide-number">01 / 11</span>
+    </section>
+
     <section class="slide" id="slide-1" data-title="Opening">
       <div class="slide-inner">
-        <p class="kicker">Solution proposal</p>
-        <h1>Apparel supply chain work management system</h1>
-        <p class="lead">A central platform for account visibility, purchase order automation, sales performance, and profitability tracking.</p>
-        <div class="meta-row">
-          <span class="pill">
-            <svg viewBox="0 0 24 24"><path d="M3 3v18h18"></path><path d="m7 15 4-4 4 4 5-7"></path></svg>
-            Management visibility
-          </span>
-          <span class="pill">
-            <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><path d="M14 2v6h6"></path><path d="M8 13h8"></path><path d="M8 17h5"></path></svg>
-            PO extraction
-          </span>
-          <span class="pill">
-            <svg viewBox="0 0 24 24"><path d="M12 2v20"></path><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7H14a3.5 3.5 0 0 1 0 7H6"></path></svg>
-            Profitability tracking
-          </span>
-        </div>
+          <p class="kicker">Solution proposal</p>
+          <h1>Apparel supply chain work management system</h1>
+          <p class="lead">A central platform for account visibility, purchase order automation, sales performance, and profitability tracking.</p>
+          <div class="meta-row">
+            <span class="pill">
+              <svg viewBox="0 0 24 24"><path d="M3 3v18h18"></path><path d="m7 15 4-4 4 4 5-7"></path></svg>
+              Management visibility
+            </span>
+            <span class="pill">
+              <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><path d="M14 2v6h6"></path><path d="M8 13h8"></path><path d="M8 17h5"></path></svg>
+              PO extraction
+            </span>
+            <span class="pill">
+              <svg viewBox="0 0 24 24"><path d="M12 2v20"></path><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7H14a3.5 3.5 0 0 1 0 7H6"></path></svg>
+              Profitability tracking
+            </span>
+          </div>
         <div class="metric-rail" aria-label="Core solution themes">
           <div class="metric">
             <strong>01</strong>
@@ -1214,7 +1503,7 @@
           </div>
         </div>
       </div>
-      <span class="slide-number">01 / 9</span>
+      <span class="slide-number">02 / 11</span>
     </section>
 
     <section class="slide" id="slide-2" data-title="Executive Summary">
@@ -1248,7 +1537,7 @@
           </div>
         </div>
       </div>
-      <span class="slide-number">02 / 9</span>
+      <span class="slide-number">03 / 11</span>
     </section>
 
     <section class="slide understanding-slide" id="slide-understanding" data-title="What We Understand">
@@ -1318,7 +1607,7 @@
           </div>
         </div>
       </div>
-      <span class="slide-number">03 / 9</span>
+      <span class="slide-number">04 / 11</span>
     </section>
 
     <section class="slide" id="slide-3" data-title="Current Challenge">
@@ -1387,7 +1676,7 @@
           </div>
         </div>
       </div>
-      <span class="slide-number">04 / 9</span>
+      <span class="slide-number">05 / 11</span>
     </section>
 
     <section class="slide" id="slide-4" data-title="Future State">
@@ -1412,7 +1701,7 @@
           </div>
         </div>
       </div>
-      <span class="slide-number">05 / 9</span>
+      <span class="slide-number">06 / 11</span>
     </section>
 
     <section class="slide" id="slide-5" data-title="Modules">
@@ -1462,7 +1751,7 @@
           </div>
         </div>
       </div>
-      <span class="slide-number">06 / 9</span>
+      <span class="slide-number">07 / 11</span>
     </section>
 
     <section class="slide" id="slide-6" data-title="PO Automation">
@@ -1508,7 +1797,7 @@
           <span class="field">Total value</span>
         </div>
       </div>
-      <span class="slide-number">07 / 9</span>
+      <span class="slide-number">08 / 11</span>
     </section>
 
     <section class="slide" id="slide-7" data-title="Dashboard">
@@ -1550,7 +1839,7 @@
           </div>
         </div>
       </div>
-      <span class="slide-number">08 / 9</span>
+      <span class="slide-number">09 / 11</span>
     </section>
 
     <section class="slide" id="slide-8" data-title="Profitability">
@@ -1580,7 +1869,37 @@
           </div>
         </div>
       </div>
-      <span class="slide-number">09 / 9</span>
+      <span class="slide-number">10 / 11</span>
+    </section>
+
+    <section class="slide" id="thank-you" data-title="Thank You">
+      <div class="slide-inner thank-layout">
+        <div>
+          <p class="kicker">Thank you</p>
+          <h2 class="thank-title">Thank you.</h2>
+          <p class="lead">We look forward to discussing the workflow, data sources, and the right system direction for the apparel supply chain management platform.</p>
+        </div>
+        <div class="thank-card">
+          <p class="intro-label">Presented by</p>
+          <h3>Ayaan</h3>
+          <strong class="intro-company">Mayura Software Solutions</strong>
+          <div class="contact-list">
+            <div class="contact-row">
+              <span class="contact-label">Phone</span>
+              <a class="contact-value" href="tel:+918019752192">+91 8019752192</a>
+            </div>
+            <div class="contact-row">
+              <span class="contact-label">Email</span>
+              <a class="contact-value" href="mailto:ayaan.candy@mayurasoft.com">ayaan.candy@mayurasoft.com</a>
+            </div>
+            <div class="contact-row">
+              <span class="contact-label">Website</span>
+              <a class="contact-value" href="https://www.mayurasoft.com" target="_blank" rel="noopener">www.mayurasoft.com</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <span class="slide-number">11 / 11</span>
     </section>
   </main>
 
